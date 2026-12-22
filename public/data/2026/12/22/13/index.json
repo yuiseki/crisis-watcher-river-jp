@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-22T04:42:25.404Z",
+  "timeZone": "Asia/Tokyo",
+  "hourPath": "2026/12/22/13",
+  "source": "https://k.river.go.jp/swin/files/area_info/current/{prefCode}.json",
+  "totalItems": 0,
+  "floodCount": 0,
+  "warningCount": 0,
+  "items": []
+}
