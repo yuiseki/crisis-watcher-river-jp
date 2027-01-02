@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T18:39:07.185Z",
+  "generatedAt": "2027-01-02T00:22:00.640Z",
   "timeZone": "Asia/Tokyo",
-  "hourPath": "2027/01/02/03",
+  "hourPath": "2027/01/02/09",
   "source": "https://k.river.go.jp/swin/files/area_info/current/{prefCode}.json",
   "totalItems": 0,
   "floodCount": 0,
